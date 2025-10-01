@@ -26,12 +26,14 @@ export default function AdminLoginPage() {
     const password = formData.get("password") as string
 
     try {
-      // Admin tablosundan kullanıcıyı kontrol et
-      const { data: admin } = await supabase
+            
+      const { data: admin, error } = await supabase
         .from("admins")
         .select("id, username, password_hash")
         .eq("username", username)
-        .single()
+        .single();
+      
+      if (error) throw error;
 
       if (!admin) {
         throw new Error("Kullanıcı bulunamadı")

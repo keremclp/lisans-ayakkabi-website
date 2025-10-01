@@ -4,6 +4,8 @@
 import Link from "next/link"
 import { useState, useEffect } from "react"
 import { Menu, X, ShoppingBag, Sun, Moon } from "lucide-react"
+import { Icon } from 'lucide-react';
+import { sneaker } from '@lucide/lab';
 import { useTheme } from "next-themes"
 import { Button } from "@/components/ui/button"
 import { cn } from "@/lib/utils"
@@ -36,19 +38,20 @@ export default function Header() {
           : "bg-transparent"
       )}
     >
-      <div className="container mx-auto px-4">
+      <div className="mx-auto px-6">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <Link
             href="/"
             className="relative z-10 flex items-center space-x-2 group"
           >
-            <div className="relative">
-              <ShoppingBag className="h-8 w-8 text-primary transition-transform group-hover:scale-110" />
+            <div className="relative ">
+              {/* <ShoppingBag className="h-8 w-8 text-primary transition-transform group-hover:scale-110" /> */}
+              <Icon iconNode={sneaker} className="h-8 w-8 text-primary transition-transform group-hover:scale-110" />
               <div className="absolute inset-0 bg-primary/20 blur-xl group-hover:bg-primary/30 transition-colors" />
             </div>
             <span className="text-2xl font-bold bg-gradient-to-r from-primary to-primary/70 bg-clip-text text-transparent">
-              Adataha
+              Lisans Ayakkabı
             </span>
           </Link>
 
@@ -58,7 +61,7 @@ export default function Header() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="px-4 py-2 text-sm font-medium text-foreground/80 hover:text-primary transition-colors relative group"
+                className="px-4 py-2 text-lg font-medium text-foreground/80 hover:text-primary transition-colors relative group"
               >
                 {link.label}
                 <span className="absolute bottom-0 left-0 w-full h-0.5 bg-primary scale-x-0 group-hover:scale-x-100 transition-transform origin-center" />
