@@ -12,10 +12,10 @@ export default function Footer() {
           {/* Company Info */}
           <div className="space-y-4">
             <h3 className="text-lg font-bold bg-gradient-to-r from-primary to-primary/70 bg-clip-text text-transparent">
-              Adataha
+              Lisans Ayakkabı
             </h3>
             <p className="text-sm text-muted-foreground">
-              Cafe ve restaurantlar için kaliteli ürünler sunan güvenilir partneriniz.
+              Ayakkabı üretiminde kaliteli çözümler sunan güvenilir partneriniz.
             </p>
             <div className="flex space-x-3">
               <Link
@@ -25,18 +25,12 @@ export default function Footer() {
                 <Facebook className="h-5 w-5 text-muted-foreground group-hover:text-primary transition-colors" />
               </Link>
               <Link
-                href="https://www.instagram.com/adatahagidakahve"
+                href="https://www.instagram.com/lisansayakkabi42"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center hover:bg-primary/20 transition-colors group"
               >
                 <Instagram className="h-5 w-5 text-muted-foreground group-hover:text-primary transition-colors" />
-              </Link>
-              <Link
-                href="#"
-                className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center hover:bg-primary/20 transition-colors group"
-              >
-                <Twitter className="h-5 w-5 text-muted-foreground group-hover:text-primary transition-colors" />
               </Link>
             </div>
           </div>
@@ -126,7 +120,7 @@ export default function Footer() {
               <li className="flex items-start space-x-3">
                 <MapPin className="h-5 w-5 text-muted-foreground mt-0.5 flex-shrink-0" />
                 <span className="text-sm text-muted-foreground">
-                  Sakarya, Türkiye
+                  Konya, Türkiye
                 </span>
               </li>
               <li className="flex items-start space-x-3">
@@ -145,7 +139,7 @@ export default function Footer() {
                       href="tel:+905325659667"
                       className="hover:text-primary transition-colors"
                     >
-                      Tel: 0532 565 96 67
+                      Tel: 0543 235 59 86
                     </a>
                   </div>
                 </div>
@@ -165,7 +159,7 @@ export default function Footer() {
 
         <div className="mt-8 pt-8 border-t text-center">
           <p className="text-sm text-muted-foreground">
-            © {currentYear} Adataha. Tüm hakları saklıdır.
+            © {currentYear} Lisans Ayakkabı. Tüm hakları saklıdır.
           </p>
         </div>
       </div>

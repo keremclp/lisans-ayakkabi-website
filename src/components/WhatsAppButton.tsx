@@ -12,7 +12,7 @@ export default function WhatsAppButton() {
     return null
   }
 
-  const phoneNumber = "905325659667" // Telefon numaranızı güncelleyin
+  const phoneNumber = "905432355986" // Telefon numaranızı güncelleyin
   const message = "Merhaba, ürünleriniz hakkında bilgi almak istiyorum."
   
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`

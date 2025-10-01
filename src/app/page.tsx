@@ -97,18 +97,18 @@ export default async function HomePage() {
               {/* Badge */}
               <div className="inline-flex items-center space-x-2 bg-primary/10 text-primary rounded-full px-4 py-2 mb-6">
                 <Sparkles className="h-4 w-4" />
-                <span className="text-sm font-medium">Profesyonel Cafe & Restaurant Ürünleri</span>
+                <span className="text-sm font-medium">Profesyonel Ayakkabı & Deri Ürünleri</span>
               </div>
 
               {/* Title */}
               <h1 className="text-4xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-foreground to-foreground/70 bg-clip-text text-transparent">
-                Kalite ve Lezzet Bir Arada
+                Kalite ve Konfor Bir Arada
               </h1>
 
               {/* Description */}
               <p className="text-xl text-muted-foreground mb-12 max-w-2xl mx-auto">
-                Cafe ve restaurantınız için ihtiyacınız olan tüm ürünler. 
-                Şuruplardan kahvelere, pürelerden bar soslara kadar geniş ürün yelpazemizle hizmetinizdeyiz.
+                Sıfırdan ayakkabıya, kalite ve ustalık bir arada.
+                Özgün tasarımlar ve kusursuz üretimle ayağınıza özel ayakkabılar.
               </p>
 
               {/* Stats */}

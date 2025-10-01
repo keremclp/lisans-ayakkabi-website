@@ -67,8 +67,8 @@ export default function ContactPage() {
     {
       icon: Phone,
       title: "Telefon",
-      content: "+90 276 5466 0264",
-      link: "tel:+9027654660264"
+      content: "+90 543 235 59 86",
+      link: "tel:+905432355986"
     },
     {
       icon: Mail,
@@ -79,7 +79,7 @@ export default function ContactPage() {
     {
       icon: MapPin,
       title: "Adres",
-      content: "Sakarya, Türkiye",
+      content: "Konya, Türkiye",
       link: null
     },
     {
@@ -233,7 +233,7 @@ export default function ContactPage() {
                 <Button 
                   variant="outline" 
                   className="w-full"
-                  onClick={() => window.open('https://wa.me/905325659667?text=Merhaba, Adataha ürünleri hakkında bilgi almak istiyorum.', '_blank')}
+                  onClick={() => window.open('https://wa.me/905432355986?text=Merhaba, Adataha ürünleri hakkında bilgi almak istiyorum.', '_blank')}
                 >
                   WhatsApp ile İletişime Geç
                 </Button>

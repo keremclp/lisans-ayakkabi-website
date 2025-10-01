@@ -94,8 +94,8 @@ export default function AboutPage() {
                   <div>
                     <h3 className="font-semibold text-lg mb-2">Adres</h3>
                     <p className="text-muted-foreground">
-                      İstiklal, 398. Sk. No:1 D:e<br />
-                      54050 Serdivan/Sakarya
+                      Fevziçakmak, 10711. Sk. No:2 D:e<br />
+                       42050 Karatay/Konya
                     </p>
                   </div>
                 </div>
@@ -103,14 +103,14 @@ export default function AboutPage() {
                 {/* Map Container */}
                 <div className="w-full h-80 rounded-xl overflow-hidden border">
                   <iframe
-                    src="https://www.google.com/maps?q=40.768869, 30.375568&hl=tr&z=16&output=embed"
+                    src="https://www.google.com/maps?q=37.927185, 32.538872&hl=tr&z=16&output=embed"
                     width="100%"
                     height="100%"
                     style={{ border: 0 }}
                     allowFullScreen
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Adataha İş Yeri Konumu"
+                    title="Lisans Ayakkabı İş Yeri Konumu"
                   />
                 </div>
               </div>
@@ -118,7 +118,7 @@ export default function AboutPage() {
 
             {/* Features */}
             <div>
-              <h2 className="text-3xl font-bold text-center mb-12">Neden Adataha?</h2>
+              <h2 className="text-3xl font-bold text-center mb-12">Neden Lisans Ayakkabı?</h2>
               <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 {features.map((feature, index) => (
                   <div
